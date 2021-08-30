@@ -1,7 +1,3 @@
-# Käyttöohjeet
-
----
-
 ## Kaikille avoimet toiminnallisuudet
 
 ### Etusivu
