@@ -1,10 +1,3 @@
-[![Node.js CI on push](https://github.com/lumawelhot/Luma-varaukset/actions/workflows/node-ci-push.yml/badge.svg?branch=main)](https://github.com/lumawelhot/Luma-varaukset/actions/workflows/node-ci-push.yml)
-[![luma-varaukset](https://img.shields.io/endpoint?url=https://dashboard.cypress.io/badge/simple/qwar56/main&style=flat&logo=cypress)](https://dashboard.cypress.io/projects/qwar56/runs)
-[![codecov](https://codecov.io/gh/lumawelhot/Luma-varaukset/branch/main/graph/badge.svg?token=MKjBJz1234)](https://codecov.io/gh/lumawelhot/Luma-varaukset)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-
-# LUMA-varaukset
-
 LUMA-varaukset on Helsingin yliopiston LUMA-tiedeluokkien tiedevierailujen varaamiseen tarkoitettu web-sovellus. Varausjärjestelmässä opettaja voi selata tarjolla olevia tiedevierailuja kalenterinäkymässä, suodattaa niitä esimerkiksi luokka-asteen mukaan sekä tehdä varauksia. Tiedeluokkien työntekijät voivat luoda uusia vierailuja ja tarkastella tehtyjä varauksia.
 
 Sovellus on toteutettu Helsingin yliopiston aineopintojen kurssille Ohjelmistotuotantoprojekti (kesä 2021). Ensimmäinen release on julkaistu 30.6.2021, ja sovelluskehitys jatkuu kurssin päätyttyä muissa projekteissa.
