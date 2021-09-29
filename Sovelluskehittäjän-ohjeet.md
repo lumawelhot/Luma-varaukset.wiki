@@ -1,5 +1,3 @@
-# Ohjeet
-
 ## Paikallinen asennus
 
  Jotta sovellusta voidaan ajaa, koneelle on asennettava [Node.js](https://nodejs.org/), jonka mukana asentuu myös npm-pakkaustenhallintatyökalu. 
@@ -105,3 +103,35 @@ Asenna [docker](https://docs.docker.com/engine/install/) koneeseen.
         PUBLIC_URL=/luma-varaukset npm run build && docker cp build luma-varaukset-app:/app/backend
     - Hyvä, jos haluat nopeasti testata muutokset tuotantomoodissa!
     - Ei toimi välttämättä Windows-käyttäjillä
+
+## Tietokannan varmuuskopioiminen
+
+Tietokanta voidaan varmuuskopioida kopioimalla sovelluksen juuresta ```data``` hakemisto. Kyseinen hakemisto sisältää kaiken tietokantaan tallennetun tiedon.
+
+## Halutun tiedon poistaminen tietokannasta
+
+1. Varmista, että kontit ja erityisesti mongo kontti on käynnissä ennen kuin jatkat seuraavaan kohtaan
+
+2. Siirry mongo kontin sisään komennolla
+
+       docker exec -it luma-varaukset-db bash
+
+3. Tietokantaan pääsee kirjoittamalla komento
+
+       mongo
+
+4. Siirry ```luma-varaukset``` tietokantaan komennolla
+
+       use luma-varaukset
+
+5. Tietokannassa olemassa olevat mongo modelit voidaan listata komennolla
+
+       show collections
+
+6. Mikäli esimerkiksi halutaan poistaa ```events``` tietueen sisältämä data, voidaan se poistaa komennolla
+
+       db.events.deleteMany({})
+
+## Tietokannan nollaaminen poistamalla koko tietokanta
+
+Varoitus! Älä tyhjennä tällä tavalla tietokantaa, mikäli tarkoitus on tyhjentää vain yksittäisiä tietoja tietokannasta. Tietokannan voi nollata täysin poistamalla sovelluksen juuressa oleva ```data``` hakemisto. Mikäli datahakemisto poistetaan kokonaa, tulee tällöin tietokantaan alustaa ylläpitäjän tunnukset käyttämällä ```initialize.sh``` scriptiä.
