@@ -20,7 +20,7 @@
           SECRET=kirjoita tähän satunnainen pitkä merkkijono tai numero 
           PORT=3001
           EMAILHOST=SMTP-palvelimen osoite, esim. Ethereal-palvelimen osoite
-          EMAILUSER=SMPTP-palvelimelle luotu käyttäjätunnus
+          EMAILUSER=SMTP-palvelimelle luotu käyttäjätunnus
           EMAILPASSWORD=käyttäjätunnuksen salasana
           EMAILPORT=587
 
