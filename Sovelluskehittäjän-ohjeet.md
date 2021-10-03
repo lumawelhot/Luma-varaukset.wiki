@@ -134,4 +134,4 @@ Tietokanta voidaan varmuuskopioida kopioimalla sovelluksen juuresta ```data``` h
 
 ## Tietokannan nollaaminen poistamalla koko tietokanta
 
-Varoitus! Älä tyhjennä tällä tavalla tietokantaa, mikäli tarkoitus on tyhjentää vain yksittäisiä tietoja tietokannasta. Tietokannan voi nollata täysin poistamalla sovelluksen juuressa oleva ```data``` hakemisto. Mikäli datahakemisto poistetaan kokonaa, tulee tällöin tietokantaan alustaa ylläpitäjän tunnukset käyttämällä ```initialize.sh``` scriptiä.
+Varoitus! Älä tyhjennä tällä tavalla tietokantaa, mikäli tarkoitus on tyhjentää vain yksittäisiä tietoja tietokannasta. Tietokannan voi nollata täysin poistamalla sovelluksen juuressa oleva ```data``` hakemisto. Mikäli datahakemisto poistetaan kokonaan, tulee tällöin tietokantaan alustaa ylläpitäjän tunnukset käyttämällä ```initialize.sh``` scriptiä.
