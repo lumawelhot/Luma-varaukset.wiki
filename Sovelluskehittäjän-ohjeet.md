@@ -47,6 +47,17 @@
 
 ---
 
+## Admin-käyttäjä
+
+Sovelluksessa on valmiina admin-käyttäjä: 
+
+* Tunnus: Admin
+* Salasana: salainen
+
+Tätä käyttäjää voi käyttää kehityksessä, mutta sitä ei tule käyttää tuotannossa.
+
+---
+
 ## Testien ajaminen
 
 Jest-testien ajaminen sekä `frontendissa` että `backendissa`
